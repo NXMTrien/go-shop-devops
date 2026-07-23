@@ -150,7 +150,7 @@ function App() {
           </div>
         ))}
         {products.length === 0 && (
-          <p>Chưa có sản phẩm nào — thêm sản phẩm đầu tiên ở form trên 👆</p>
+          <p>Chưa có sản phẩm nào  👆</p>
         )}
       </div>
     </div>
