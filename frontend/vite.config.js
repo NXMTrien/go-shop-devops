@@ -9,8 +9,10 @@ export default defineConfig({
     // → code chỉ cần gọi axios.get('/api/products'), không hardcode domain.
     // Khi lên PRODUCTION: Nginx cũng proxy y hệt → cùng 1 code chạy cả 2 nơi.
     proxy: {
-      '/api': 'http://localhost:8080',
-      '/uploads': 'http://localhost:8080'
+      // '/api': 'http://localhost:8080',
+      // '/uploads': 'http://localhost:8080'
+       '/api': 'https://go-shop.trien.click/',
+      '/uploads': 'https://go-shop.trien.click/'
     }
   }
 })
